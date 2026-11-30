@@ -21,6 +21,13 @@ RUN apk add --no-cache \
         'cmake' \
         'coreutils' \
         'dbus-dev' \
+        'ffmpeg-dev' \
+        'libvorbis-dev' \
+        'libvpx-dev' \
+        'opus-dev' \
+        'pkgconf' \
+        'x264-dev' \
+        'x265-dev' \
         'findutils' \
         'gettext-dev' \
         'git' \
@@ -59,7 +66,7 @@ RUN apk add --no-cache \
                 --enable-dvbcsa \
                 --enable-hdhomerun_client \
                 --enable-kqueue \
-                --disable-libav \
+                --enable-libav \
                 --enable-pngquant \
                 --disable-vue_cache \
                 --enable-vue_build \
@@ -79,6 +86,8 @@ RUN apk add --no-cache \
         'avahi' \
         'bzip2' \
         'dbus-libs' \
+        'ffmpeg' \
+        'ffmpeg-libs' \
         'gnu-libiconv-libs' \
         'libcrypto3' \
         'libdvbcsa' \
